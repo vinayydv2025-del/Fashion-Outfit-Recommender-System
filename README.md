@@ -122,3 +122,90 @@ print(f"Rationale: {first_outfit['stylist_rationale']}")
 ---
 *Good luck with the assignment! We look forward to seeing your creative and technical solutions.*
 # ML-Intern-Task
+
+## My Solution
+
+### Fashion Outfit Recommender System
+
+#### Project Overview
+
+This project recommends outfits based on a user's occasion and gender. Users can enter a simple text query such as "I am a female attending a wedding" or "I need an outfit for a party", and the system suggests suitable outfit combinations along with styling explanations.
+
+The goal of the project is to provide quick and relevant fashion recommendations using a simple rule-based recommendation approach.
+
+## Features
+
+* Outfit recommendations based on user queries
+* Occasion detection from natural language input
+* Gender-specific recommendations
+* Multiple outfit suggestions
+* Product image display for recommended outfits
+* Styling explanations for each recommendation
+* Interactive web application built with Streamlit
+
+## Dataset
+
+The project uses two datasets:
+
+* `products.csv` – Contains product information such as name, brand, category, price, and image paths.
+* `outfits.csv` – Contains curated outfit combinations and styling descriptions.
+
+## Technologies Used
+
+* Python
+* Pandas
+* Streamlit
+
+## Implementation Summary
+
+The recommendation system analyzes user queries, detects the occasion and gender, and retrieves matching outfits from the curated dataset. The application displays outfit recommendations along with stylist explanations to help users understand why the outfit is suitable for the selected occasion.
+
+The solution includes:
+- Dataset exploration and analysis
+- Rule-based recommendation logic
+- Natural language query handling
+- Streamlit-based user interface
+- Product image retrieval and display
+- Explainable recommendations using stylist rationale
+## How to Run
+
+Install the required packages:
+
+```bash
+pip install -r requirements.txt
+```
+
+Run the application:
+
+```bash
+streamlit run app.py
+```
+
+## Example Queries
+
+* I am a female attending a wedding
+* I am a male attending a wedding
+* I am attending an office meeting
+* I need a party outfit
+* I am going on a vacation
+
+## Project Structure
+
+```text
+ML-TASK/
+│
+├── app.py
+├── products.csv
+├── outfits.csv
+├── requirements.txt
+├── README.md
+│
+├── notebooks/
+│   └── dataset_analysis.ipynb
+│
+├── src/
+│   └── recommed.py
+│
+└── images/
+```
+
